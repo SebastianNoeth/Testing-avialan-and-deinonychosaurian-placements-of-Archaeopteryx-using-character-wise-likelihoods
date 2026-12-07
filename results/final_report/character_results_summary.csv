@@ -1,0 +1,15 @@
+Metric,Value
+Total characters,374
+Strong characters,74
+Strong characters favouring H1,36
+Strong characters favouring H2,38
+Mean Delta_lnL,0.030715775401069567
+Median Delta_lnL,0.01445000000000185
+Minimum Delta_lnL,-3.4208999999999996
+Maximum Delta_lnL,3.817
+Net Delta_lnL from strong characters,2.7626000000000097
+Net Delta_lnL from weak characters,8.725100000000008
+Total Delta_lnL,11.487700000000018
+Top ten H1 contribution,33.03009999999999
+Top ten H2 contribution,-30.442
+Net contribution of top twenty,2.58809999999999

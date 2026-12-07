@@ -1,0 +1,22 @@
+# Reconstructed from the original IQ-TREE logs; run from repository root.
+# Explicit seeds added where IQ-TREE originally assigned them automatically.
+# Output prefixes here are the original analysis paths; use run_iqtree.py to avoid overwriting archived results.
+
+iqtree3 -s data_processed/Xu_etal_2011b_ML.nex -st MORPH -m MK+ASC -g constraints/archaeopteryx_avialan.constraint -o Allosaurus_fragilis -T 2 -seed 2829 --prefix results/repeated_tree_searches/H1_avialan_seed2829
+iqtree3 -s data_processed/Xu_etal_2011b_ML.nex -st MORPH -m MK+ASC -g constraints/archaeopteryx_avialan.constraint -o Allosaurus_fragilis -T 2 -seed 3823 --prefix results/repeated_tree_searches/H1_avialan_seed3823
+iqtree3 -s data_processed/Xu_etal_2011b_ML.nex -st MORPH -m MK+ASC -g constraints/archaeopteryx_avialan.constraint -o Allosaurus_fragilis -T 2 -seed 4962 --prefix results/repeated_tree_searches/H1_avialan_seed4962
+iqtree3 -s data_processed/Xu_etal_2011b_ML.nex -st MORPH -m MK+ASC -g constraints/archaeopteryx_avialan.constraint -o Allosaurus_fragilis -T 2 -seed 9885 --prefix results/repeated_tree_searches/H1_avialan_seed9885
+iqtree3 -s data_processed/Xu_etal_2011b_ML.nex -st MORPH -m MK+ASC -g constraints/archaeopteryx_deinonychosaur.constraint -o Allosaurus_fragilis -T 2 -seed 2829 --prefix results/repeated_tree_searches/H2_deinonychosaurian_seed2829
+iqtree3 -s data_processed/Xu_etal_2011b_ML.nex -st MORPH -m MK+ASC -g constraints/archaeopteryx_deinonychosaur.constraint -o Allosaurus_fragilis -T 2 -seed 3823 --prefix results/repeated_tree_searches/H2_deinonychosaurian_seed3823
+iqtree3 -s data_processed/Xu_etal_2011b_ML.nex -st MORPH -m MK+ASC -g constraints/archaeopteryx_deinonychosaur.constraint -o Allosaurus_fragilis -T 2 -seed 4962 --prefix results/repeated_tree_searches/H2_deinonychosaurian_seed4962
+iqtree3 -s data_processed/Xu_etal_2011b_ML.nex -st MORPH -m MK+ASC -g constraints/archaeopteryx_deinonychosaur.constraint -o Allosaurus_fragilis -T 2 -seed 9885 --prefix results/repeated_tree_searches/H2_deinonychosaurian_seed9885
+iqtree3 -s data_processed/Xu_etal_2011b_ML.nex -st MORPH -m MK+ASC -g constraints/archaeopteryx_avialan.constraint -T 2 --prefix results/initial_avialan -seed 179367
+iqtree3 -s data_processed/Xu_etal_2011b_ML.nex -st MORPH -m MK+ASC -g constraints/archaeopteryx_deinonychosaur.constraint -T 2 --prefix results/initial_deinonychosaur -seed 558202
+iqtree3 -s data_processed/Xu_etal_2011b_ML.nex -st MORPH -m MK+ASC -o Allosaurus_fragilis -T 2 -seed 908704 --prefix results/initial_unconstrained
+iqtree3 -s data_processed/Xu_etal_2011b_ML.nex -st MORPH -m MK+ASC -o Allosaurus_fragilis -T 2 -seed 2829 --prefix results/repeated_tree_searches/unconstrained_seed2829
+iqtree3 -s data_processed/Xu_etal_2011b_ML.nex -st MORPH -m MK+ASC -o Allosaurus_fragilis -T 2 -seed 3823 --prefix results/repeated_tree_searches/unconstrained_seed3823
+iqtree3 -s data_processed/Xu_etal_2011b_ML.nex -st MORPH -m MK+ASC -o Allosaurus_fragilis -T 2 -seed 4962 --prefix results/repeated_tree_searches/unconstrained_seed4962
+iqtree3 -s data_processed/Xu_etal_2011b_ML.nex -st MORPH -m MK+ASC -o Allosaurus_fragilis -T 2 -seed 9885 --prefix results/repeated_tree_searches/unconstrained_seed9885
+iqtree3 -s data_processed/Xu_etal_2011b_ML.nex -st MORPH -m MK+ASC -z results/candidate_trees.tre -n 0 -zb 10000 -au -zw -T 2 -seed 707070 --prefix results/topology_tests
+iqtree3 -s data_processed/Xu_etal_2011b_ML.nex -st MORPH -m MK+ASC -te results/repeated_tree_searches/H1_avialan_seed4962.treefile -wslr -T 2 --prefix results/character_support/H1_character_likelihoods -seed 530911
+iqtree3 -s data_processed/Xu_etal_2011b_ML.nex -st MORPH -m MK+ASC -te results/repeated_tree_searches/H2_deinonychosaurian_seed4962.treefile -wslr -T 2 --prefix results/character_support/H2_character_likelihoods -seed 584234

@@ -1,0 +1,16 @@
+Analysis,Seed,Log_likelihood,Tree_file
+unconstrained,2829,-7635.8016,results/repeated_tree_searches/repeats_unconstrained/unconstrained_seed2829.treefile
+unconstrained,3823,-7635.8012,results/repeated_tree_searches/unconstrained_seed3823.treefile
+unconstrained,4962,-7635.8023,results/repeated_tree_searches/repeats_unconstrained/unconstrained_seed4962.treefile
+unconstrained,9885,-7635.8016,results/repeated_tree_searches/repeats_unconstrained/unconstrained_seed9885.treefile
+unconstrained,908704,-7635.8016,results/initial_unconstrained.treefile
+H1 avialan,2829,-7645.1574,results/repeated_tree_searches/repeats_avialan/H1_avialan_seed2829.treefile
+H1 avialan,3823,-7636.2952,results/repeated_tree_searches/repeats_avialan/H1_avialan_seed3823.treefile
+H1 avialan,4962,-7636.2948,results/repeated_tree_searches/H1_avialan_seed4962.treefile
+H1 avialan,9885,-7636.2965,results/repeated_tree_searches/repeats_avialan/H1_avialan_seed9885.treefile
+H1 avialan,179367,-7636.2966,results/initial_avialan.treefile
+H2 deinonychosaurian,2829,-7647.7838,results/repeated_tree_searches/repeats_deinonychosaurian/H2_deinonychosaurian_seed2829.treefile
+H2 deinonychosaurian,3823,-7647.7832,results/repeated_tree_searches/repeats_deinonychosaurian/H2_deinonychosaurian_seed3823.treefile
+H2 deinonychosaurian,4962,-7647.7828,results/repeated_tree_searches/H2_deinonychosaurian_seed4962.treefile
+H2 deinonychosaurian,9885,-7647.7832,results/repeated_tree_searches/repeats_deinonychosaurian/H2_deinonychosaurian_seed9885.treefile
+H2 deinonychosaurian,558202,-7647.7835,results/initial_deinonychosaur.treefile

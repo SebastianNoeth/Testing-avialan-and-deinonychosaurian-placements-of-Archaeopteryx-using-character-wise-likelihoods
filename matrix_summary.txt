@@ -1,0 +1,41 @@
+Matrix source: 
+Graeme T. Lloyd’s online phylogenetic matrix database,
+Mesozoic Dinosaurs section; NEXUS version of Xu et al. (2011).
+
+Original publication: 
+Xu, X., You, H.-L., Du, K. & Han, F.-L. (2011).
+“An Archaeopteryx-like theropod from China and the origin of Avialae.”
+Nature 475: 465–470.
+DOI: 10.1038/nature10288
+
+File name: 
+Xu_et_al_2011_matrix_original
+
+Number of taxa: 
+89
+
+Number of characters: 
+374
+
+Data type:
+Discrete morphological characters, with character states 0–4
+(NEXUS STANDARD-type data).
+
+Missing-data symbol: 
+?
+
+Inapplicable-data symbol: 
+-
+
+Polymorphisms present:
+Yes
+
+Ordered characters:
+None explicitly specified. All characters are treated as unordered
+by default (DEFTYPE=unord).
+
+Excluded characters:
+None explicitly specified.
+
+Outgroup:
+Not specified in the NEXUS file.

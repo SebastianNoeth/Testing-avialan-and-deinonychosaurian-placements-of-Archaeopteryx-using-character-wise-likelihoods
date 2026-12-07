@@ -1,0 +1,214 @@
+IQ-TREE version 3.1.3 for Windows 64-bit built Jun 19 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    DESKTOP-UFSKPTE (AVX2, FMA3, 31 GB RAM)
+Command: D:\Programme\iqtree-3.1.3-Windows\iqtree-3.1.3-Windows\bin\iqtree3.exe -s .\data_processed\Xu_etal_2011b_ML.nex -st MORPH -m MK+ASC -o Allosaurus_fragilis -T 2 -seed 9885 --prefix .\results\day3_repeats\unconstrained_seed9885
+Seed:    9885 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Fri Jul 24 13:13:53 2026
+Kernel:  AVX+FMA - 2 threads (8 CPU cores detected)
+
+Reading alignment file .\data_processed\Xu_etal_2011b_ML.nex ... Nexus format detected
+Alignment has 89 sequences with 374 columns, 374 distinct patterns
+371 parsimony-informative, 3 singleton sites, 0 constant sites
+                                       Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 0.0001033 secs
+   1  Allosaurus_fragilis                      2.94%    failed      0.00%
+   2  Sinraptor                               22.46%    failed      0.00%
+   3  Dilong_paradoxus                        41.98%    failed      0.03%
+   4  Eotyrannus_lengi                        77.81%    failed      2.87%
+   5  Tyrannosaurus_rex                        7.22%    failed      0.00%
+   6  Gorgosaurus_libratus                     8.29%    failed      0.00%
+   7  Tanycolagreus_topwilsoni                55.08%    failed      0.03%
+   8  Coelurus_fragilis                       69.79%    passed     18.38%
+   9  Ornitholestes_hermanni                  35.03%    failed      0.02%
+  10  Huaxiagnathus_orientalis                39.30%    failed      0.00%
+  11  Sinosauropteryx_prima                   33.16%    failed      0.00%
+  12  Deinocheirus_mirificus                  85.03%    passed     30.35%
+  13  Harpymimus_okladnikovi                  43.05%    failed      0.52%
+  14  Pelecanimimus_polyodon                  56.42%    passed     22.32%
+  15  Shenzhousaurus_orientalis               59.09%    failed      0.64%
+  16  Archaeornithomimus_asiaticus            57.49%    passed     45.04%
+  17  Garudimimus_brevipes                    45.72%    passed     29.46%
+  18  Anserimimus_planinychus                 82.89%    passed     18.98%
+  19  Ornithomimus_edmontonicus               16.31%    passed     95.04%
+  20  Struthiomimus_altus                     13.37%    passed     93.83%
+  21  Gallimimus_bullatus                     10.96%    passed     82.56%
+  22  Falcarius_utahensis                     40.64%    passed     57.05%
+  23  Beipiaosaurus_inexpectus                76.47%    passed     43.04%
+  24  Alxasaurus_elesitaiensis                62.30%    passed     80.82%
+  25  Nothronychus_mckinleyi                  77.01%    passed     93.56%
+  26  Erliansaurus_bellamanus                 81.02%    passed     50.85%
+  27  Nanshiungosaurus_brevispinus            89.57%    passed     15.88%
+  28  Neimongosaurus_yangi                    66.31%    passed     53.68%
+  29  Segnosaurus_galbiensis                  69.25%    passed     44.56%
+  30  Erlikosaurus_andrewsi                   58.56%    passed     86.11%
+  31  43Compsognathus_longipes                44.92%    failed      0.02%
+  32  Therizinosaurus_cheloniformis           87.70%    passed     93.20%
+  33  Protarchaeopteryx_robusta               59.63%    passed     31.02%
+  34  Elmisaurus_rarus                        87.97%    passed     60.85%
+  35  Rinchenia_mongoliensis                  69.52%    failed      0.52%
+  36  Citipati_osmolskae                      16.84%    passed     14.63%
+  37  Ingenia_yanshini                        30.75%    passed     19.27%
+  38  Khaan_mckennai                          23.26%    passed      6.93%
+  39  Heyuannia_huangi                        59.36%    passed     96.05%
+  40  Byronosaurus_jaffei                     72.73%    passed     48.40%
+  41  Sinornithoides_youngi                   45.99%    passed     79.37%
+  42  IGM100_44_unnamed_troodontid            83.16%    passed     76.44%
+  43  Troodon_formosus                        55.61%    failed      2.75%
+  44  Saurornithoides_mongoliensis            61.50%    passed     19.84%
+  45  Zanabazar_junior                        67.11%    passed     86.91%
+  46  Unenlagia                               80.48%    failed      0.00%
+  47  Buitreraptor_gonzalezorum               51.60%    failed      0.37%
+  48  Rahonavis_ostromi                       68.98%    failed      0.00%
+  49  Bambiraptor_feinbergi                   25.40%    passed     40.57%
+  50  Sinornithosaurus_millenii               38.24%    passed     13.05%
+  51  Microraptor_zhaoianus                   39.04%    failed      0.59%
+  52  NGMC91_unnamed_dromaeosaurid            57.75%    passed     32.68%
+  53  IGM100_1015_undescribed_dromaeosaurid   67.11%    passed     92.27%
+  54  Adasaurus_mongoliensis                  69.79%    passed     53.85%
+  55  Velociraptor_mongoliensis                1.60%    passed     25.53%
+  56  Saurornitholestes_langstoni             65.24%    passed     26.23%
+  57  Deinonychus_antirrhopus                 17.91%    passed     71.18%
+  58  Achillobator_giganticus                 67.11%    passed     90.21%
+  59  Dromaeosaurus_albertensis               68.72%    passed      9.87%
+  60  Utahraptor_ostrommaysi                  83.96%    passed     92.26%
+  61  Atrociraptor_marshalli                  90.37%    passed     34.44%
+  62  Epidendrosaurus_ningchengensis          50.80%    passed     92.49%
+  63  Epidexipteryx_ningchengensis            56.42%    failed      4.12%
+  64  Archaeopteryx_lithographica             13.90%    passed     25.17%
+  65  Wellnhoferia_grandis                    50.80%    failed      0.84%
+  66  Jeholornis_prima                        48.13%    failed      0.61%
+  67  Sapeornis_chaoyangensis                 40.11%    failed      2.75%
+  68  Confuciusornis_sanctus                  32.89%    failed      0.04%
+  69  Protopteryx_fengningensis               60.43%    failed      0.36%
+  70  Yanornis_martini                        52.94%    failed      1.54%
+  71  Hagryphus_giganteus                     90.11%    passed     70.90%
+  72  Microvenator_celer                      71.39%    passed     70.61%
+  73  Avimimus_portentosus                    55.35%    passed     91.38%
+  74  Oviraptor_philoceratops                 57.75%    passed     31.38%
+  75  Conchoraptor_gracilis                   45.45%    passed      9.70%
+  76  Chirostenotes_pergracilis               64.71%    passed     88.57%
+  77  Incisivosaurus_gauthieri                66.84%    passed     53.57%
+  78  IGM100_42_unnamed_oviraptorid           31.82%    failed      1.46%
+  79  Anchiornis_huxleyi                      31.55%    failed      3.60%
+  80  Xiaotingia_zhengi                       45.19%    failed      0.11%
+  81  Sinovenator_changii                     37.17%    passed     23.00%
+  82  Mei_long                                37.17%    passed      5.27%
+  83  Similicaudipteryx                       31.02%    passed     57.13%
+  84  Caudipteryx                             30.75%    passed     94.53%
+  85  Haplocherius                            18.45%    passed     10.77%
+  86  Patagonykus_puertai                     82.89%    passed     15.97%
+  87  Mononykus_olecranus                     58.29%    passed     28.68%
+  88  Shuvuuia_deserti                        22.19%    passed      7.62%
+  89  Alvarezsaurus_calvoi                    82.62%    passed     60.62%
+WARNING: 51 sequences contain more than 50% gaps/ambiguity
+****  TOTAL                                   51.81%  29 sequences failed composition chi2 test (p-value<5%; df=4)
+Checking for duplicate sequences: done in 0.0004018 secs
+Creating fast initial parsimony tree by random order stepwise addition...
+0.018 seconds, parsimony score: 1528 (based on 374 sites)
+
+NOTE: 1 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -8328.194
+Optimal log-likelihood: -8059.239
+Parameters optimization took 1 rounds (0.026 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.0058634 secs
+Computing ML distances took 0.017134 sec (of wall-clock time) 0.015625 sec (of CPU time)
+WARNING: Some pairwise ML distances are too long (saturated)
+Setting up auxiliary I and S matrices: done in 0.0002882 secs
+Constructing RapidNJ tree: done in 0.0005756 secs
+Computing RapidNJ tree took 0.009040 sec (of wall-clock time) 0.015625 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -8340.127
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 0.618 second
+Computing log-likelihood of 98 initial trees ... 0.582 seconds
+Current best score: -7774.782
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -7702.405
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 2: -7686.397
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 3: -7646.701
+Iteration 10 / LogL: -7670.937 / Time: 0h:0m:2s
+Iteration 20 / LogL: -7677.475 / Time: 0h:0m:3s
+Finish initializing candidate tree set (20)
+Current best tree score: -7646.701 / CPU time: 3.084
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Estimate model parameters (epsilon = 0.100)
+UPDATE BEST LOG-LIKELIHOOD: -7646.594
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 24: -7646.507
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 29: -7646.122
+Iteration 30 / LogL: -7646.312 / Time: 0h:0m:4s (0h:0m:14s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 38: -7639.973
+Iteration 40 / LogL: -7662.443 / Time: 0h:0m:5s (0h:0m:13s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 41: -7639.589
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 43: -7639.534
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 50: -7639.062
+Iteration 50 / LogL: -7639.062 / Time: 0h:0m:6s (0h:0m:12s left)
+UPDATE BEST LOG-LIKELIHOOD: -7639.062
+Iteration 60 / LogL: -7658.025 / Time: 0h:0m:7s (0h:0m:10s left)
+Iteration 70 / LogL: -7639.634 / Time: 0h:0m:8s (0h:0m:9s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 72: -7636.349
+Iteration 80 / LogL: -7644.138 / Time: 0h:0m:9s (0h:0m:10s left)
+Iteration 90 / LogL: -7643.897 / Time: 0h:0m:10s (0h:0m:9s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 98: -7635.807
+Iteration 100 / LogL: -7639.626 / Time: 0h:0m:11s (0h:0m:11s left)
+Iteration 110 / LogL: -7636.110 / Time: 0h:0m:12s (0h:0m:9s left)
+UPDATE BEST LOG-LIKELIHOOD: -7635.804
+Iteration 120 / LogL: -7636.063 / Time: 0h:0m:13s (0h:0m:8s left)
+BETTER TREE FOUND at iteration 123: -7635.802
+Iteration 130 / LogL: -7638.262 / Time: 0h:0m:14s (0h:0m:10s left)
+Iteration 140 / LogL: -7637.017 / Time: 0h:0m:14s (0h:0m:8s left)
+Iteration 150 / LogL: -7644.281 / Time: 0h:0m:15s (0h:0m:7s left)
+Iteration 160 / LogL: -7638.581 / Time: 0h:0m:16s (0h:0m:6s left)
+Iteration 170 / LogL: -7635.970 / Time: 0h:0m:17s (0h:0m:5s left)
+Iteration 180 / LogL: -7636.683 / Time: 0h:0m:18s (0h:0m:4s left)
+Iteration 190 / LogL: -7635.824 / Time: 0h:0m:19s (0h:0m:3s left)
+Iteration 200 / LogL: -7636.221 / Time: 0h:0m:20s (0h:0m:2s left)
+Iteration 210 / LogL: -7638.433 / Time: 0h:0m:21s (0h:0m:1s left)
+Iteration 220 / LogL: -7637.927 / Time: 0h:0m:22s (0h:0m:0s left)
+TREE SEARCH COMPLETED AFTER 224 ITERATIONS / Time: 0h:0m:22s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -7635.802
+Optimal log-likelihood: -7635.802
+Parameters optimization took 1 rounds (0.008 sec)
+BEST SCORE FOUND : -7635.802
+Total tree length: 6.021
+
+Total number of iterations: 224
+CPU time used for tree search: 43.609 sec (0h:0m:43s)
+Wall-clock time used for tree search: 22.494 sec (0h:0m:22s)
+Total CPU time used: 43.922 sec (0h:0m:43s)
+Total wall-clock time used: 22.741 sec (0h:0m:22s)
+
+Analysis results written to: 
+  IQ-TREE report:                .\results\day3_repeats\unconstrained_seed9885.iqtree
+  Maximum-likelihood tree:       .\results\day3_repeats\unconstrained_seed9885.treefile
+  Likelihood distances:          .\results\day3_repeats\unconstrained_seed9885.mldist
+  Screen log file:               .\results\day3_repeats\unconstrained_seed9885.log
+
+Date and Time: Fri Jul 24 13:14:17 2026

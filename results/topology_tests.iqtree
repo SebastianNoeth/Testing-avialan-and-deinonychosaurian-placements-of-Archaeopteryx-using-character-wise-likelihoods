@@ -1,0 +1,284 @@
+IQ-TREE 3.1.3 built Jun 19 2026
+
+Input file name: .\data_processed\Xu_etal_2011b_ML.nex
+Type of analysis: tree reconstruction
+Random seed number: 707070
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 89 sequences with 374 morphological sites
+Number of constant sites: 0 (= 0% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 0 (= 0% of all sites)
+Number of parsimony informative sites: 371
+Number of distinct site patterns: 374
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: MK+FQ+ASC
+
+State frequencies: (equal frequencies)
+
+Model of rate heterogeneity: Uniform
+
+STARTING TREE
+-------------
+
+Log-likelihood of the tree: -7998.7530 (s.e. 197.8751)
+Unconstrained log-likelihood (without tree): -2215.6717
+Number of free parameters (#branches + #model parameters): 175
+Akaike information criterion (AIC) score: 16347.5060
+Corrected Akaike information criterion (AICc) score: 16658.6171
+Bayesian information criterion (BIC) score: 17034.2507
+
+Total tree length (sum of branch lengths): 7.1005
+Sum of internal branch lengths: 4.0621 (57.2082% of tree length)
+
+WARNING: 9 near-zero internal branches (<0.0027) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Allosaurus_fragilis' is drawn at root
+
++--Allosaurus_fragilis
+|
++--Sinraptor
+|
+|          +--Dilong_paradoxus
+|       +--|
+|       |  |  +--Eotyrannus_lengi
+|       |  +--|
+|       |     |   +--Tyrannosaurus_rex
+|       |     +---|
+|       |         +--Gorgosaurus_libratus
+|    +--|
+|    |  |  +--Tanycolagreus_topwilsoni
+|    |  +--|
+|    |     +--Coelurus_fragilis
++----|
+     |         +--Ornitholestes_hermanni
+     |     +---|
+     |     |   |                     +----Falcarius_utahensis
+     |     |   |            +--------|
+     |     |   |            |        |     +**Beipiaosaurus_inexpectus
+     |     |   |            |        +-----|
+     |     |   |            |              |  +**Alxasaurus_elesitaiensis
+     |     |   |            |              +--|
+     |     |   |            |                 |  +---Nothronychus_mckinleyi
+     |     |   |            |                 +--|
+     |     |   |            |                    |  +**Neimongosaurus_yangi
+     |     |   |            |                    +--|
+     |     |   |            |                       |  +**Segnosaurus_galbiensis
+     |     |   |            |                       +--|
+     |     |   |            |                          +--Erlikosaurus_andrewsi
+     |     |   |         +**|
+     |     |   |         |  |        +--Protarchaeopteryx_robusta
+     |     |   |         |  |     +--|
+     |     |   |         |  |     |  |            +----Rahonavis_ostromi
+     |     |   |         |  |     |  |       +----|
+     |     |   |         |  |     |  |       |    |       +--Sinornithosaurus_millenii
+     |     |   |         |  |     |  |       |    +-------|
+     |     |   |         |  |     |  |       |            |  +--Microraptor_zhaoianus
+     |     |   |         |  |     |  |       |            +--|
+     |     |   |         |  |     |  |       |               +--NGMC91_unnamed_dromaeosaurid
+     |     |   |         |  |     |  |   +---|
+     |     |   |         |  |     |  |   |   |     +--Archaeopteryx_lithographica
+     |     |   |         |  |     |  |   |   |  +--|
+     |     |   |         |  |     |  |   |   |  |  +--Wellnhoferia_grandis
+     |     |   |         |  |     |  |   |   +--|
+     |     |   |         |  |     |  |   |      |    +--Jeholornis_prima
+     |     |   |         |  |     |  |   |      +----|
+     |     |   |         |  |     |  |   |           |     +---Sapeornis_chaoyangensis
+     |     |   |         |  |     |  |   |           |  +--|
+     |     |   |         |  |     |  |   |           |  |  +-------Confuciusornis_sanctus
+     |     |   |         |  |     |  |   |           +--|
+     |     |   |         |  |     |  |   |              |   +--Protopteryx_fengningensis
+     |     |   |         |  |     |  |   |              +---|
+     |     |   |         |  |     |  |   |                  +--Yanornis_martini
+     |     |   |         |  |     |  +---|
+     |     |   |         |  |     |      |           +--Epidendrosaurus_ningchengensis
+     |     |   |         |  |     |      +-----------|
+     |     |   |         |  |     |                  +---Epidexipteryx_ningchengensis
+     |     |   |         |  |  +--|
+     |     |   |         |  |  |  |               +-----Elmisaurus_rarus
+     |     |   |         |  |  |  |          +----|
+     |     |   |         |  |  |  |          |    +**Chirostenotes_pergracilis
+     |     |   |         |  |  |  |       +--|
+     |     |   |         |  |  |  |       |  |                 +--Rinchenia_mongoliensis
+     |     |   |         |  |  |  |       |  |              +--|
+     |     |   |         |  |  |  |       |  |              |  +**IGM100_42_unnamed_oviraptorid
+     |     |   |         |  |  |  |       |  |           +--|
+     |     |   |         |  |  |  |       |  |           |  +--Citipati_osmolskae
+     |     |   |         |  |  |  |       |  |        +--|
+     |     |   |         |  |  |  |       |  |        |  |        +**Ingenia_yanshini
+     |     |   |         |  |  |  |       |  |        |  |     +--|
+     |     |   |         |  |  |  |       |  |        |  |     |  +--Heyuannia_huangi
+     |     |   |         |  |  |  |       |  |        |  |  +**|
+     |     |   |         |  |  |  |       |  |        |  |  |  +**Khaan_mckennai
+     |     |   |         |  |  |  |       |  |        |  +--|
+     |     |   |         |  |  |  |       |  |        |     +--Conchoraptor_gracilis
+     |     |   |         |  |  |  |       |  |     +--|
+     |     |   |         |  |  |  |       |  |     |  +--Oviraptor_philoceratops
+     |     |   |         |  |  |  |       |  |  +--|
+     |     |   |         |  |  |  |       |  |  |  +-------Avimimus_portentosus
+     |     |   |         |  |  |  |       |  +**|
+     |     |   |         |  |  |  |       |     +---Microvenator_celer
+     |     |   |         |  |  |  +-------|
+     |     |   |         |  |  |          |     +--Incisivosaurus_gauthieri
+     |     |   |         |  |  |          |  +--|
+     |     |   |         |  |  |          |  |  +--Similicaudipteryx
+     |     |   |         |  |  |          +--|
+     |     |   |         |  |  |             +--Caudipteryx
+     |     |   |         |  +--|
+     |     |   |         |     |                     +--Byronosaurus_jaffei
+     |     |   |         |     |                  +**|
+     |     |   |         |     |                  |  |  +--Sinornithoides_youngi
+     |     |   |         |     |                  |  +--|
+     |     |   |         |     |                  |     |    +--Troodon_formosus
+     |     |   |         |     |                  |     +----|
+     |     |   |         |     |                  |          |  +--Saurornithoides_mongoliensis
+     |     |   |         |     |                  |          +**|
+     |     |   |         |     |                  |             +**Zanabazar_junior
+     |     |   |         |     |             +----|
+     |     |   |         |     |             |    +**IGM100_44_unnamed_troodontid
+     |     |   |         |     |          +--|
+     |     |   |         |     |          |  +--Sinovenator_changii
+     |     |   |         |     |       +--|
+     |     |   |         |     |       |  +--Mei_long
+     |     |   |         |     |    +--|
+     |     |   |         |     |    |  |    +--Anchiornis_huxleyi
+     |     |   |         |     |    |  +----|
+     |     |   |         |     |    |       +---------Xiaotingia_zhengi
+     |     |   |         |     +----|
+     |     |   |         |          +-------Buitreraptor_gonzalezorum
+     |     |   |     +---|
+     |     |   |     |   |                                 +**Unenlagia
+     |     |   |     |   |                    +------------|
+     |     |   |     |   |                    |            +--Hagryphus_giganteus
+     |     |   |     |   |                 +**|
+     |     |   |     |   |                 |  |     +--IGM100_1015_undescribed_dromaeosaurid
+     |     |   |     |   |                 |  |  +--|
+     |     |   |     |   |                 |  |  |  |  +--Velociraptor_mongoliensis
+     |     |   |     |   |                 |  |  |  +--|
+     |     |   |     |   |                 |  |  |     +--Saurornitholestes_langstoni
+     |     |   |     |   |                 |  +--|
+     |     |   |     |   |                 |     +--Deinonychus_antirrhopus
+     |     |   |     |   |              +--|
+     |     |   |     |   |              |  |  +--Dromaeosaurus_albertensis
+     |     |   |     |   |              |  +--|
+     |     |   |     |   |              |     +**Atrociraptor_marshalli
+     |     |   |     |   |           +--|
+     |     |   |     |   |           |  +--Adasaurus_mongoliensis
+     |     |   |     |   |        +--|
+     |     |   |     |   |        |  +---Bambiraptor_feinbergi
+     |     |   |     |   +--------|
+     |     |   |     |            |     +**Achillobator_giganticus
+     |     |   |     |            +-----|
+     |     |   |     |                  +--Utahraptor_ostrommaysi
+     |     |   |  +--|
+     |     |   |  |  |            +**Patagonykus_puertai
+     |     |   |  |  |         +--|
+     |     |   |  |  |         |  |     +**Mononykus_olecranus
+     |     |   |  |  |         |  +-----|
+     |     |   |  |  |         |        +--Shuvuuia_deserti
+     |     |   |  |  +---------|
+     |     |   |  |            +--Alvarezsaurus_calvoi
+     |     |   +--|
+     |     |      +-------------------Nanshiungosaurus_brevispinus
+     +-----|
+           |      +--Huaxiagnathus_orientalis
+           |  +---|
+           |  |   |     +--Sinosauropteryx_prima
+           |  |   |  +--|
+           |  |   |  |  +--43Compsognathus_longipes
+           |  |   +**|
+           |  |      |                  +**Erliansaurus_bellamanus
+           |  |      +------------------|
+           |  |                         +-------Therizinosaurus_cheloniformis
+           +**|
+              |            +---Deinocheirus_mirificus
+              |         +--|
+              |         |  |  +----Pelecanimimus_polyodon
+              |         |  +--|
+              |         |     |  +--Shenzhousaurus_orientalis
+              |         |     +**|
+              |         |        |     +--Archaeornithomimus_asiaticus
+              |         |        |  +--|
+              |         |        |  |  |        +--Anserimimus_planinychus
+              |         |        |  |  |     +--|
+              |         |        |  |  |     |  +**Ornithomimus_edmontonicus
+              |         |        |  |  |  +--|
+              |         |        |  |  |  |  +--Struthiomimus_altus
+              |         |        |  |  +--|
+              |         |        |  |     +**Gallimimus_bullatus
+              |         |        +--|
+              |         |           +--Garudimimus_brevipes
+              |  +------|
+              |  |      +--Harpymimus_okladnikovi
+              +--|
+                 +------------Haplocherius
+
+Tree in newick format:
+
+(Allosaurus_fragilis:0.0236493999,Sinraptor:0.0136348377,(((Dilong_paradoxus:0.0366638205,(Eotyrannus_lengi:0.0482314147,(Tyrannosaurus_rex:0.0066028418,Gorgosaurus_libratus:0.0143259509):0.0648469282):0.0285455330):0.0228422699,(Tanycolagreus_topwilsoni:0.0119286136,Coelurus_fragilis:0.0166157610):0.0392683507):0.0238782103,((Ornitholestes_hermanni:0.0278415583,(((((Falcarius_utahensis:0.0793089571,(Beipiaosaurus_inexpectus:0.0000010000,(Alxasaurus_elesitaiensis:0.0000010000,(Nothronychus_mckinleyi:0.0632542098,(Neimongosaurus_yangi:0.0000010000,(Segnosaurus_galbiensis:0.0000010000,Erlikosaurus_andrewsi:0.0098864478):0.0167129134):0.0388710270):0.0301424739):0.0199175574):0.0881261720):0.1310822114,(((Protarchaeopteryx_robusta:0.0532529961,(((Rahonavis_ostromi:0.0737333660,(Sinornithosaurus_millenii:0.0034996581,(Microraptor_zhaoianus:0.0105451003,NGMC91_unnamed_dromaeosaurid:0.0138782086):0.0317896238):0.1123800393):0.0779518016,((Archaeopteryx_lithographica:0.0152943118,Wellnhoferia_grandis:0.0169496444):0.0414369773,(Jeholornis_prima:0.0544044394,((Sapeornis_chaoyangensis:0.0557873113,Confuciusornis_sanctus:0.1184393968):0.0090178518,(Protopteryx_fengningensis:0.0245429557,Yanornis_martini:0.0439041360):0.0596930774):0.0485320219):0.0834551862):0.0525769833):0.0611766882,(Epidendrosaurus_ningchengensis:0.0230264299,Epidexipteryx_ningchengensis:0.0681513784):0.1763162968):0.0560363858):0.0088081243,(((Elmisaurus_rarus:0.0940166570,Chirostenotes_pergracilis:0.0000010000):0.0723067142,((((((Rinchenia_mongoliensis:0.0091921246,IGM100_42_unnamed_oviraptorid:0.0000010000):0.0110736671,Citipati_osmolskae:0.0236663428):0.0095877139,(((Ingenia_yanshini:0.0000010000,Heyuannia_huangi:0.0376806822):0.0254970877,Khaan_mckennai:0.0000010000):0.0000010000,Conchoraptor_gracilis:0.0303716858):0.0177251071):0.0183941834,Oviraptor_philoceratops:0.0169578232):0.0385538084,Avimimus_portentosus:0.1223551973):0.0219789392,Microvenator_celer:0.0558753295):0.0000023231):0.0552215704,((Incisivosaurus_gauthieri:0.0400295345,Similicaudipteryx:0.0153097126):0.0148878651,Caudipteryx:0.0449016354):0.0128123135):0.1160125145):0.0156823044,((((((Byronosaurus_jaffei:0.0119642064,(Sinornithoides_youngi:0.0034815666,(Troodon_formosus:0.0264849717,(Saurornithoides_mongoliensis:0.0079007805,Zanabazar_junior:0.0000010000):0.0000010000):0.0816285850):0.0086175452):0.0000023095,IGM100_44_unnamed_troodontid:0.0000010000):0.0719965342,Sinovenator_changii:0.0313337258):0.0077129232,Mei_long:0.0332761364):0.0387335781,(Anchiornis_huxleyi:0.0211804238,Xiaotingia_zhengi:0.1532188897):0.0726032869):0.0382236029,Buitreraptor_gonzalezorum:0.1229707421):0.0825530589):0.0150877817):0.0000027156,((((((Unenlagia:0.0000010000,Hagryphus_giganteus:0.0426896046):0.1947304895,((IGM100_1015_undescribed_dromaeosaurid:0.0194691091,(Velociraptor_mongoliensis:0.0104779214,Saurornitholestes_langstoni:0.0147763685):0.0079456493):0.0178796653,Deinonychus_antirrhopus:0.0185280680):0.0136169768):0.0000025453,(Dromaeosaurus_albertensis:0.0373998938,Atrociraptor_marshalli:0.0000010000):0.0314934759):0.0127080382,Adasaurus_mongoliensis:0.0272809251):0.0198489424,Bambiraptor_feinbergi:0.0574395591):0.0485691330,(Achillobator_giganticus:0.0000010000,Utahraptor_ostrommaysi:0.0527220751):0.0853599365):0.1343929002):0.0589550009,((Patagonykus_puertai:0.0000010000,(Mononykus_olecranus:0.0000023791,Shuvuuia_deserti:0.0197845018):0.0929804280):0.0458448514,Alvarezsaurus_calvoi:0.0292896263):0.1428376864):0.0364982609,Nanshiungosaurus_brevispinus:0.2901069345):0.0267829434):0.0661893504,((Huaxiagnathus_orientalis:0.0102099683,((Sinosauropteryx_prima:0.0262954011,43Compsognathus_longipes:0.0057599616):0.0159355524,(Erliansaurus_bellamanus:0.0000026813,Therizinosaurus_cheloniformis:0.1186819060):0.2767749069):0.0015372085):0.0660470830,(((Deinocheirus_mirificus:0.0628561812,(Pelecanimimus_polyodon:0.0789750219,(Shenzhousaurus_orientalis:0.0189946820,((Archaeornithomimus_asiaticus:0.0150370456,(((Anserimimus_planinychus:0.0317122251,Ornithomimus_edmontonicus:0.0000010000):0.0193321633,Struthiomimus_altus:0.0093297973):0.0092530856,Gallimimus_bullatus:0.0000010000):0.0307868007):0.0206935090,Garudimimus_brevipes:0.0095615319):0.0353117957):0.0000029779):0.0264304715):0.0339567841,Harpymimus_okladnikovi:0.0195699758):0.1027554445,Haplocherius:0.1819435769):0.0376314524):0.0000023414):0.0956530014):0.0830246597);
+
+
+USER TREES
+----------
+
+See .\results\day3_topology_tests.trees for trees with branch lengths.
+
+Tree      logL    deltaL  bp-RELL    p-KH     p-SH    p-WKH    p-WSH       c-ELW       p-AU
+-------------------------------------------------------------------------------------------
+  1 -7635.801202       0   0.443 +  0.526 +      1 +  0.526 +  0.688 +     0.444 +        1 + 
+  2 -7636.294767 0.49357    0.36 +  0.474 +  0.733 +  0.474 +  0.729 +      0.36 +    0.581 + 
+  3  -7647.78282  11.982   0.198 +  0.278 +  0.333 +  0.255 +  0.324 +     0.197 +     0.25 + 
+
+deltaL  : logL difference from the maximal logl in the set.
+bp-RELL : bootstrap proportion using RELL method (Kishino et al. 1990).
+p-KH    : p-value of one sided Kishino-Hasegawa test (1989).
+p-SH    : p-value of Shimodaira-Hasegawa test (2000).
+p-WKH   : p-value of weighted KH test.
+p-WSH   : p-value of weighted SH test.
+c-ELW   : Expected Likelihood Weight (Strimmer & Rambaut 2002).
+p-AU    : p-value of approximately unbiased (AU) test (Shimodaira, 2002).
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+All tests performed 10000 resamplings using the RELL method.
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t .\results\day3_topology_tests.treefile -m "MK{1,1,1,1,1,1,1,1,1,1}+FQ+ASC" -st "MORPH{5}" --length 374
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s .\data_processed\Xu_etal_2011b_ML.nex --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s .\data_processed\Xu_etal_2011b_ML.nex --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Jul 24 14:06:33 2026
+Total CPU time used: 0.141 seconds (0h:0m:0s)
+Total wall-clock time used: 0.852 seconds (0h:0m:0s)
+

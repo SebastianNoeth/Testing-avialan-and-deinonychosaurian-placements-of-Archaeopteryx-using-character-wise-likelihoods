@@ -1,0 +1,276 @@
+Most of the analysis was done via the powershell, for which I can´t provide a file. 
+Instead I am going to put the code here:
+=> Before anything however you will need to download IQ-TREE (Version used here: 3.1.3) and the nexus-file.
+
+
+Open Powershell in your desired project folder.
+
+
+Check wether IQ-TREE runs and what version it has:
+=> Replace "path" with your own path on your device
+& "path\iqtree3.exe" -version
+
+
+Run a readability test:
+=> In my case I had to replace the polymorphic codings and rerun it again.
+& "path\iqtree3.exe" -s ".\data_processed\Xu_etal_2011b.nex" -st MORPH -m MK -n 0 -T 2 --prefix ".\results\readability_test"
+
+
+Results readability test:
+=> In your results folder you should find something along the lines of the following files:
+	1) readability_test.log 
+	=> You can check this file for taxa, characters, wether it accepts polymorphic codings and a full report
+	2) readability_test.iqtree
+	3) readability_test.treefile
+
+
+Creating the constraint files:
+=> For this we need to create two files:
+	1) Avialan constraint
+		(
+    			(Archaeopteryx,Jeholornis,Confuciusornis),
+   			(Velociraptor,Sinovenator),
+    			Allosaurus
+		);
+	=> In this we have three branches:
+		-> The avialan hypothesis group
+		-> The deinonychosaur reference group
+		-> The outgroup
+	2) Deinonychosaurian constraint
+		(
+			(Archaeopteryx_lithographica,Velociraptor_mongoliensis,Sinovenator_changii),
+			(Jeholornis_prima,Confuciusornis_sanctus),
+			Allosaurus_fragilis
+		);
+
+
+Checking the contents of the contrsint files in PowerShell:
+Get-Content ".\constraints\archaeopteryx_avialan.constraint"
+Get-Content ".\constraints\archaeopteryx_deinonychosaur.constraint"
+
+
+Run a quick constraint-readability test for the avialan contraint:
+& "D:\Programme\iqtree-3.1.3-Windows\iqtree-3.1.3-Windows\bin\iqtree3.exe" `
+-s ".\data_processed\Xu_etal_2011b_ML.nex" `
+-st MORPH `
+-m MK+ASC `
+-g ".\constraints\archaeopteryx_avialan.constraint" `
+-n 0 `
+-T 2 `
+--prefix ".\results\constraint_test_avialan"
+
+
+Do the same for the deinonychosaurian constraint:
+& "D:\Programme\iqtree-3.1.3-Windows\iqtree-3.1.3-Windows\bin\iqtree3.exe" `
+-s ".\data_processed\Xu_etal_2011b_ML.nex" `
+-st MORPH `
+-m MK+ASC `
+-g ".\constraints\archaeopteryx_deinonychosaur.constraint" `
+-n 0 `
+-T 2 `
+--prefix ".\results\constraint_test_deinonychosaur"
+
+
+Run the unconstrained analysis: 
+& "D:\Programme\iqtree-3.1.3-Windows\iqtree-3.1.3-Windows\bin\iqtree3.exe" `
+-s ".\data_processed\Xu_etal_2011b_ML.nex" `
+-st MORPH `
+-m MK+ASC `
+-o Allosaurus_fragilis `
+-T 2 `
+-seed 908704 `
+--prefix ".\results\unconstrained"
+
+
+Run the avialan constraint:
+& "D:\Programme\iqtree-3.1.3-Windows\iqtree-3.1.3-Windows\bin\iqtree3.exe" 
+-s ".\data_processed\Xu_etal_2011b_ML.nex" 
+-st MORPH 
+-m MK+ASC 
+-g ".\constraints\archaeopteryx_avialan.constraint" 
+-T 2 
+--prefix ".\results\avialan"
+
+
+Run the deinonychosaurian constraint:
+& "D:\Programme\iqtree-3.1.3-Windows\iqtree-3.1.3-Windows\bin\iqtree3.exe" 
+-s ".\data_processed\Xu_etal_2011b_ML.nex" 
+-st MORPH 
+-m MK+ASC 
+-g ".\constraints\archaeopteryx_deinonychosaur.constraint" 
+-T 2 
+--prefix ".\results\deinonychosaur"
+
+
+Repeated analysis:
+=> For this we need some random seeds
+=> I chose to generate four random seeds via the google number generator
+=> The resulting seeds are: 2829; 3823; 4962; 9885
+
+
+Repeated unconstrained analysis:
+& "D:\Programme\iqtree-3.1.3-Windows\iqtree-3.1.3-Windows\bin\iqtree3.exe" `
+-s ".\data_processed\Xu_etal_2011b_ML.nex" `
+-st MORPH `
+-m MK+ASC `
+-o Allosaurus_fragilis `
+-T 2 `
+-seed 2829 `
+--prefix ".\results\day3_repeats\unconstrained_seed2829"
+
+& "D:\Programme\iqtree-3.1.3-Windows\iqtree-3.1.3-Windows\bin\iqtree3.exe" `
+-s ".\data_processed\Xu_etal_2011b_ML.nex" `
+-st MORPH `
+-m MK+ASC `
+-o Allosaurus_fragilis `
+-T 2 `
+-seed 3823 `
+--prefix ".\results\day3_repeats\unconstrained_seed3823"
+
+& "D:\Programme\iqtree-3.1.3-Windows\iqtree-3.1.3-Windows\bin\iqtree3.exe" `
+-s ".\data_processed\Xu_etal_2011b_ML.nex" `
+-st MORPH `
+-m MK+ASC `
+-o Allosaurus_fragilis `
+-T 2 `
+-seed 4962 `
+--prefix ".\results\day3_repeats\unconstrained_seed4962"
+
+& "D:\Programme\iqtree-3.1.3-Windows\iqtree-3.1.3-Windows\bin\iqtree3.exe" `
+-s ".\data_processed\Xu_etal_2011b_ML.nex" `
+-st MORPH `
+-m MK+ASC `
+-o Allosaurus_fragilis `
+-T 2 `
+-seed 9885 `
+--prefix ".\results\day3_repeats\unconstrained_seed9885"
+
+
+Repeated avialan analysis:
+& "D:\Programme\iqtree-3.1.3-Windows\iqtree-3.1.3-Windows\bin\iqtree3.exe" `
+-s ".\data_processed\Xu_etal_2011b_ML.nex" `
+-st MORPH `
+-m MK+ASC `
+-g ".\constraints\archaeopteryx_avialan.constraint" `
+-o Allosaurus_fragilis `
+-T 2 `
+-seed 2829 `
+--prefix ".\results\day3_repeats\H1_avialan_seed2829"
+
+& "D:\Programme\iqtree-3.1.3-Windows\iqtree-3.1.3-Windows\bin\iqtree3.exe" `
+-s ".\data_processed\Xu_etal_2011b_ML.nex" `
+-st MORPH `
+-m MK+ASC `
+-g ".\constraints\archaeopteryx_avialan.constraint" `
+-o Allosaurus_fragilis `
+-T 2 `
+-seed 3823 `
+--prefix ".\results\day3_repeats\H1_avialan_seed3823"
+
+& "D:\Programme\iqtree-3.1.3-Windows\iqtree-3.1.3-Windows\bin\iqtree3.exe" `
+-s ".\data_processed\Xu_etal_2011b_ML.nex" `
+-st MORPH `
+-m MK+ASC `
+-g ".\constraints\archaeopteryx_avialan.constraint" `
+-o Allosaurus_fragilis `
+-T 2 `
+-seed 4962 `
+--prefix ".\results\day3_repeats\H1_avialan_seed4962"
+
+& "D:\Programme\iqtree-3.1.3-Windows\iqtree-3.1.3-Windows\bin\iqtree3.exe" `
+-s ".\data_processed\Xu_etal_2011b_ML.nex" `
+-st MORPH `
+-m MK+ASC `
+-g ".\constraints\archaeopteryx_avialan.constraint" `
+-o Allosaurus_fragilis `
+-T 2 `
+-seed 9885 `
+--prefix ".\results\day3_repeats\H1_avialan_seed9885"
+
+
+Repeated deinonychosaurian analysis:
+& "D:\Programme\iqtree-3.1.3-Windows\iqtree-3.1.3-Windows\bin\iqtree3.exe" `
+-s ".\data_processed\Xu_etal_2011b_ML.nex" `
+-st MORPH `
+-m MK+ASC `
+-g ".\constraints\archaeopteryx_deinonychosaur.constraint" `
+-o Allosaurus_fragilis `
+-T 2 `
+-seed 2829 `
+--prefix ".\results\day3_repeats\H2_deinonychosaurian_seed2829"
+
+& "D:\Programme\iqtree-3.1.3-Windows\iqtree-3.1.3-Windows\bin\iqtree3.exe" `
+-s ".\data_processed\Xu_etal_2011b_ML.nex" `
+-st MORPH `
+-m MK+ASC `
+-g ".\constraints\archaeopteryx_deinonychosaur.constraint" `
+-o Allosaurus_fragilis `
+-T 2 `
+-seed 3823 `
+--prefix ".\results\day3_repeats\H2_deinonychosaurian_seed3823"
+
+& "D:\Programme\iqtree-3.1.3-Windows\iqtree-3.1.3-Windows\bin\iqtree3.exe" `
+-s ".\data_processed\Xu_etal_2011b_ML.nex" `
+-st MORPH `
+-m MK+ASC `
+-g ".\constraints\archaeopteryx_deinonychosaur.constraint" `
+-o Allosaurus_fragilis `
+-T 2 `
+-seed 4962 `
+--prefix ".\results\day3_repeats\H2_deinonychosaurian_seed4962"
+
+& "D:\Programme\iqtree-3.1.3-Windows\iqtree-3.1.3-Windows\bin\iqtree3.exe" `
+-s ".\data_processed\Xu_etal_2011b_ML.nex" `
+-st MORPH `
+-m MK+ASC `
+-g ".\constraints\archaeopteryx_deinonychosaur.constraint" `
+-o Allosaurus_fragilis `
+-T 2 `
+-seed 9885 `
+--prefix ".\results\day3_repeats\H2_deinonychosaurian_seed9885"
+
+
+Reading in the best trees:
+$tree1 = (Get-Content ".\results\day3_repeats\unconstrained_seed3823.treefile" -Raw).Trim()
+$tree2 = (Get-Content ".\results\day3_repeats\H1_avialan_seed4962.treefile" -Raw).Trim()
+$tree3 = (Get-Content ".\results\day3_repeats\H2_deinonychosaurian_seed4962.treefile" -Raw).Trim()
+
+
+Combin the best trees:
+[System.IO.File]::WriteAllText("$PWD\results\candidate_trees.tre", $tree1 + "`r`n" + $tree2 + "`r`n" + $tree3 + "`r`n", [System.Text.Encoding]::ASCII)
+
+
+Topology test:
+& "path\iqtree-3.1.3-Windows\iqtree-3.1.3-Windows\bin\iqtree3.exe" 
+-s ".\data_processed\Xu_etal_2011b_ML.nex" 
+-st MORPH -m MK+ASC 
+-z ".\results\candidate_trees.tre" 
+-n 0 
+-zb 10000 
+-au 
+-zw 
+-T 2 
+-seed 707070 
+--prefix ".\results\day3_topology_tests"
+
+
+Avialan character-likelihood analysis:
+& "D:\Programme\iqtree-3.1.3-Windows\iqtree-3.1.3-Windows\bin\iqtree3.exe" 
+-s ".\data_processed\Xu_etal_2011b_ML.nex" 
+-st MORPH 
+-m MK+ASC 
+-te ".\results\day3_repeats\H1_avialan_seed4962.treefile" 
+-wslr 
+-T 2 
+--prefix ".\results\day4_character_support\H1_character_likelihoods"
+
+
+Deinonychosaurian character-likelihood analysis:
+& "D:\Programme\iqtree-3.1.3-Windows\iqtree-3.1.3-Windows\bin\iqtree3.exe" 
+-s ".\data_processed\Xu_etal_2011b_ML.nex" 
+-st MORPH 
+-m MK+ASC 
+-te ".\results\day3_repeats\H2_deinonychosaurian_seed4962.treefile" 
+-wslr 
+-T 2 
+--prefix ".\results\day4_character_support\H2_character_likelihoods"

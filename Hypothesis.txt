@@ -1,0 +1,37 @@
+Research question:
+Does the Xu et al. (2011) morphological matrix fit an avialan or a
+deinonychosaurian placement of Archaeopteryx better under maximum
+likelihood using the Mk+ASC model?
+
+Hypothesis 1: Avilae
+Archaeopteryx is more closely associated with established avialans,
+represented by Jeholornis and Confuciusornis, than with representatives
+of Dromaeosauridae and Troodontidae.
+=> For this to be true Archaeopteryx lithographica, Jeholornis prima and
+Confuciusornis sanctus must occur on the same constrained side of the
+tree.
+
+Hypothesis 2: Deinonychosauria
+Archaeopteryx is more closely associated with deinonychosaurs,
+represented by Velociraptor and Sinovenator, than with the established
+avialans Jeholornis and Confuciusornis.
+=> For this to be true Archaeopteryx lithographica Velociraptor mongoliensis
+and Sinovenator changii must occur on the same constrained side.
+
+The role of each taxon is thus:
+1)Archaeopteryx_lithographica => Focal taxon whose position changes
+2)Jeholornis_prima            => Avialan reference taxon
+3)Confuciusornis_sanctus      => Avialan reference taxon
+4)Velociraptor_mongoliensis   => Dromaeosaurid reference taxon
+5)Sinovenator_changii         => Troodontid reference taxon
+6)Allosaurus_fragilis         => Outgroup used to orient the constraints
+7)Anchiornis_huxleyi          => Left unconstrained
+8)Xiaotingia_zhengi           => Left unconstrained
+9)Wellnhoferia_grandis        => Left unconstrained
+Including the "close" taxa would make the analysis a test of multiple 
+taxa at once.
+=> Only the broad placement of Archaeopteryx relative to representative
+avialans, dromaeosaurids and troodontids will be constrained. The
+internal relationships among the reference taxa will not be fully
+specified. Anchiornis, Xiaotingia, Wellnhoferia and all other taxa will
+remain free to occupy their best-fitting positions in each analysis.
